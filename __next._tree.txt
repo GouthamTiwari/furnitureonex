@@ -3,4 +3,4 @@
 :HL["/furnitureonex/_next/static/media/playfair_latin_opsz_italic-s.p.3st5d_lof94jw.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/furnitureonex/_next/static/media/playfair_latin_opsz_normal-s.p.1-5tdnzr3x85w.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"92Kh1HTh0o1ey1G1ZFBsS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"WhVUfBbGLhQ8JOEL9214o","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

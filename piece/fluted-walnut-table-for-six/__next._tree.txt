@@ -1,0 +1,8 @@
+:HL["/furnitureonex/_next/static/chunks/430ndkxen53ax.css","style"]
+:HL["/furnitureonex/_next/static/media/hanken_grotesk_latin_wght_normal-s.p.3241148m1u9do.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/furnitureonex/_next/static/media/playfair_latin_opsz_italic-s.p.3st5d_lof94jw.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/furnitureonex/_next/static/media/playfair_latin_opsz_normal-s.p.1-5tdnzr3x85w.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"fluted-walnut-table-for-six","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"piece","h":262240,"c":"$Q2"}]]
+0:{"b":"92Kh1HTh0o1ey1G1ZFBsS","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
